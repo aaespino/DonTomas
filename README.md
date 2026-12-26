@@ -7,6 +7,7 @@ App de estudio tipo Duolingo para la prueba de acceso a la UNED, con Don Arturo,
 - `ios/DonArturo.xcodeproj`: la app de iPhone. Ábrela en Xcode, elige tu iPhone y pulsa ▶︎. Funciona sin conexión.
 - `ios/actualizar.sh`: copia `index.html` al proyecto de iPhone. Ejecútalo cuando cambie la app.
 - `mascota/`: las 8 poses en PNG transparente.
+- `conocimiento/`: referencias para diseñar la app, como el [método de estudio](conocimiento/metodo-estudio.md). La app no las lee.
 
 ## Mac
 
